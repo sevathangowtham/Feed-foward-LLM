@@ -24,3 +24,4 @@ Input token
 
 ```bank -> sellf-attention  -> feed-forward -> update token```
 
+## math's need to do .
